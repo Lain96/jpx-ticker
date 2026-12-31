@@ -1,88 +1,88 @@
 {
- "market_date": "2026-12-29",
+ "market_date": "2026-12-30",
  "data_type": "daily_close",
- "generated": "2026-12-30T15:24:41.706617+00:00",
+ "generated": "2026-12-31T15:33:11.753474+00:00",
  "stocks": [
   {
    "symbol": "^N225",
    "code": "N225",
    "name": "日経平均",
-   "close": 60755.80859375,
-   "prev_close": 59947.26953125,
-   "change_pct": 1.35,
-   "date": "2026-12-29"
+   "close": 61060.4609375,
+   "prev_close": 60755.80859375,
+   "change_pct": 0.5,
+   "date": "2026-12-30"
   },
   {
    "symbol": "7203.T",
    "code": "7203",
    "name": "トヨタ",
-   "close": 3554.0,
-   "prev_close": 3551.0,
-   "change_pct": 0.08,
-   "date": "2026-12-29"
+   "close": 3627.0,
+   "prev_close": 3554.0,
+   "change_pct": 2.05,
+   "date": "2026-12-30"
   },
   {
    "symbol": "6758.T",
    "code": "6758",
    "name": "ソニーG",
-   "close": 4261.0,
-   "prev_close": 4233.0,
-   "change_pct": 0.66,
-   "date": "2026-12-29"
+   "close": 4284.0,
+   "prev_close": 4261.0,
+   "change_pct": 0.54,
+   "date": "2026-12-30"
   },
   {
    "symbol": "9984.T",
    "code": "9984",
    "name": "ソフトバンクG",
-   "close": 4377.0,
-   "prev_close": 4335.0,
-   "change_pct": 0.97,
-   "date": "2026-12-29"
+   "close": 4387.0,
+   "prev_close": 4377.0,
+   "change_pct": 0.23,
+   "date": "2026-12-30"
   },
   {
    "symbol": "8306.T",
    "code": "8306",
    "name": "三菱UFJ",
    "close": 3100.0,
-   "prev_close": 3070.0,
-   "change_pct": 0.98,
-   "date": "2026-12-29"
+   "prev_close": 3100.0,
+   "change_pct": 0.0,
+   "date": "2026-12-30"
   },
   {
    "symbol": "6861.T",
    "code": "6861",
    "name": "キーエンス",
-   "close": 15615.0,
-   "prev_close": 15565.0,
-   "change_pct": 0.32,
-   "date": "2026-12-29"
+   "close": 15575.0,
+   "prev_close": 15615.0,
+   "change_pct": -0.26,
+   "date": "2026-12-30"
   },
   {
    "symbol": "7974.T",
    "code": "7974",
    "name": "任天堂",
-   "close": 9548.0,
-   "prev_close": 9406.0,
-   "change_pct": 1.51,
-   "date": "2026-12-29"
+   "close": 9707.0,
+   "prev_close": 9548.0,
+   "change_pct": 1.67,
+   "date": "2026-12-30"
   },
   {
    "symbol": "9983.T",
    "code": "9983",
    "name": "ファストリ",
-   "close": 76110.0,
-   "prev_close": 75420.0,
-   "change_pct": 0.91,
-   "date": "2026-12-29"
+   "close": 76500.0,
+   "prev_close": 76110.0,
+   "change_pct": 0.51,
+   "date": "2026-12-30"
   },
   {
    "symbol": "9432.T",
    "code": "9432",
    "name": "NTT",
-   "close": 182.39999389648438,
-   "prev_close": 183.0,
-   "change_pct": -0.33,
-   "date": "2026-12-29"
+   "close": 187.5,
+   "prev_close": 182.39999389648438,
+   "change_pct": 2.8,
+   "date": "2026-12-30"
   }
  ]
 }
